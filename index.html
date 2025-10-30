@@ -1,0 +1,311 @@
+<p>&lt;!DOCTYPE html&gt;</p>
+<p>&lt;**** lang=&quot;en&quot;&gt;</p>
+<p>&lt;head&gt;</p>
+<p>&nbsp; &nbsp; &lt;meta charset=&quot;UTF-8&quot;&gt;</p>
+<p>&nbsp; &nbsp; &lt;**** name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;</p>
+<p>&nbsp; &nbsp; &lt;title&gt;The Smith ****** Clan&lt;/title&gt;</p>
+<p>&nbsp; &nbsp; &lt;style&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; * { margin: 0; padding: 0; box-sizing: border-box; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; body { font-family: &apos;Georgia&apos;, serif; line-height: 1.6; color: #333; background: #f8f8f8; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; nav { background: #2c3e50; color: white; padding: 1rem 0; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; nav .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .nav-title { font-size: 1.5rem; font-weight: bold; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .nav-links { display: flex; gap: 30px; list-style: none; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .nav-links a { color: white; text-decoration: none; transition: opacity 0.3s; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .nav-links a:hover { opacity: 0.7; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .hero { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 80px 20px; text-align: center; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .hero h1 { font-size: 3rem; margin-bottom: 20px; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .hero p { font-size: 1.3rem; opacity: 0.9; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .container { max-width: 1200px; margin: 0 auto; padding: 60px 20px; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .section { background: white; border-radius: 10px; padding: 40px; margin-bottom: 40px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; h2 { font-size: 2rem; margin-bottom: 30px; color: #2c3e50; border-bottom: 3px solid #667eea; padding-bottom: 10px; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-bottom: 40px; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .stat-card { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px; border-radius: 10px; text-align: center; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .stat-number { font-size: 2.5rem; font-weight: bold; margin-bottom: 10px; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .stat-label { font-size: 1rem; opacity: 0.9; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .family-tree { display: flex; flex-direction: column; align-items: center; gap: 30px; padding: 40px 20px; background: #f8f9fa; border-radius: 10px; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .generation { display: flex; gap: 40px; flex-wrap: wrap; justify-content: center; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .member-card { background: white; border: 2px solid #667eea; border-radius: 10px; padding: 20px; width: 200px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .member-avatar { width: 80px; height: 80px; border-radius: 50%; background: #667eea; color: white; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 15px; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .member-name { font-weight: bold; font-size: 1.1rem; margin-bottom: 5px; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .member-info { font-size: 0.9rem; color: #666; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .members-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 25px; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .profile-card { background: white; border: 1px solid #e0e0e0; border-radius: 10px; padding: 25px; transition: transform 0.3s, box-shadow 0.3s; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .profile-card:hover { transform: translateY(-5px); box-shadow: 0 5px 20px rgba(0,0,0,0.1); }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .profile-header { display: flex; align-items: center; gap: 15px; margin-bottom: 15px; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .profile-avatar { width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: bold; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .profile-details { flex: 1; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .profile-name { font-weight: bold; font-size: 1.1rem; color: #2c3e50; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .profile-profession { color: #667eea; font-size: 0.9rem; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .profile-info { display: flex; flex-direction: column; gap: 8px; font-size: 0.9rem; color: #666; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .info-row { display: flex; gap: 8px; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .info-label { font-weight: 600; color: #333; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .search-filter { display: flex; gap: 15px; margin-bottom: 30px; flex-wrap: wrap; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; input[type=&quot;text&quot;], input[type=&quot;tel&quot;], input[type=&quot;email&quot;], select { padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem; flex: 1; min-width: 200px; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 20px; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .form-group { display: flex; flex-direction: column; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; label { font-weight: 600; margin-bottom: 8px; color: #2c3e50; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; textarea { padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem; font-family: inherit; resize: vertical; min-height: 100px; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; input:focus, select:focus, textarea:focus { outline: none; border-color: #667eea; box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1); }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; button { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; border: none; padding: 15px 40px; border-radius: 5px; font-size: 1rem; cursor: pointer; transition: transform 0.3s, box-shadow 0.3s; font-weight: 600; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; button:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3); }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; button:disabled { opacity: 0.6; cursor: not-allowed; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .success-message { background: #d4edda; color: #155724; padding: 15px; border-radius: 5px; margin-top: 20px; display: none; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .error-message { background: #f8d7da; color: #721c24; padding: 15px; border-radius: 5px; margin-top: 20px; display: none; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .loading { text-align: center; padding: 40px; color: #666; font-style: italic; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .refresh-btn { background: #667eea; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-bottom: 20px; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; .refresh-btn:hover { background: #5568d3; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; footer { background: #2c3e50; color: white; text-align: center; padding: 30px 20px; margin-top: 60px; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; @media (max-width: 768px) {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .hero h1 { font-size: 2rem; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .nav-links { gap: 15px; font-size: 0.9rem; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; .form-grid { grid-template-columns: 1fr; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &lt;/style&gt;</p>
+<p>&lt;/head&gt;</p>
+<p>&lt;body&gt;</p>
+<p>&nbsp; &nbsp; &lt;nav&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;container&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;*** class=&quot;nav-title&quot;&gt;🏛️ The Smith Family&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;** class=&quot;nav-links&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;li&gt;&lt;a href=&quot;#home&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;li&gt;&lt;a href=&quot;#tree&quot;&gt;Family Tree&lt;/a&gt;&lt;/li&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;li&gt;&lt;a href=&quot;#members&quot;&gt;Members&lt;/a&gt;&lt;/li&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;li&gt;&lt;a href=&quot;#register&quot;&gt;Register&lt;/a&gt;&lt;/li&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/ul&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &lt;/nav&gt;</p>
+<p>&nbsp; &nbsp; &lt;div class=&quot;hero&quot; id=&quot;home&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;h1&gt;Welcome ** Our Family Clan&lt;/h1&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;p&gt;Connecting generations, preserving *** heritage&lt;/p&gt;</p>
+<p>&nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &lt;div class=&quot;container&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;*** class=&quot;stats&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;stat-card&quot;&gt;&lt;div class=&quot;stat-number&quot; id=&quot;totalMembers&quot;&gt;0&lt;/div&gt;&lt;div class=&quot;stat-label&quot;&gt;****** Members&lt;/div&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;stat-card&quot;&gt;&lt;*** class=&quot;stat-number&quot; id=&quot;totalCities&quot;&gt;0&lt;/div&gt;&lt;div class=&quot;stat-label&quot;&gt;Cities&lt;/div&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;*** class=&quot;stat-card&quot;&gt;&lt;div class=&quot;stat-number&quot; id=&quot;totalGenerations&quot;&gt;3&lt;/div&gt;&lt;div class=&quot;stat-label&quot;&gt;Generations&lt;/div&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;section&quot; id=&quot;tree&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;h2&gt;Family Tree&lt;/h2&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;family-tree&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;generation&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;*** class=&quot;member-card&quot;&gt;&lt;*** class=&quot;member-avatar&quot;&gt;👴&lt;/div&gt;&lt;div class=&quot;member-name&quot;&gt;Grandfather Smith&lt;/div&gt;&lt;*** class=&quot;member-info&quot;&gt;Generation 1&lt;/div&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;member-card&quot;&gt;&lt;div class=&quot;member-avatar&quot;&gt;👵&lt;/div&gt;&lt;*** class=&quot;member-name&quot;&gt;*********** Smith&lt;/div&gt;&lt;div class=&quot;member-info&quot;&gt;Generation 1&lt;/div&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div style=&quot;color: #667eea; font-size: 2rem;&quot;&gt;&darr;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;generation&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;*** class=&quot;member-card&quot;&gt;&lt;*** class=&quot;member-avatar&quot;&gt;👨&lt;/div&gt;&lt;div class=&quot;member-name&quot;&gt;Father Smith&lt;/div&gt;&lt;div class=&quot;member-info&quot;&gt;********** 2&lt;/div&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;member-card&quot;&gt;&lt;div class=&quot;member-avatar&quot;&gt;👩&lt;/div&gt;&lt;div class=&quot;member-name&quot;&gt;Mother Smith&lt;/div&gt;&lt;div class=&quot;member-info&quot;&gt;Generation 2&lt;/div&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div style=&quot;color: #667eea; font-size: 2rem;&quot;&gt;&darr;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;generation&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;*** class=&quot;member-card&quot;&gt;&lt;div class=&quot;member-avatar&quot;&gt;👦&lt;/div&gt;&lt;div class=&quot;member-name&quot;&gt;Your Name&lt;/div&gt;&lt;div class=&quot;member-info&quot;&gt;Generation 3&lt;/div&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;section&quot; id=&quot;members&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;h2&gt;Family Members Directory&lt;/h2&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;refresh-btn&quot; onclick=&quot;loadMembers()&quot;&gt;🔄 Refresh Members&lt;/button&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;search-filter&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;input type=&quot;text&quot; id=&quot;searchInput&quot; placeholder=&quot;****** by name...&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;select id=&quot;cityFilter&quot;&gt;&lt;option value=&quot;&quot;&gt;All Cities&lt;/option&gt;&lt;/select&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;****** id=&quot;professionFilter&quot;&gt;&lt;option value=&quot;&quot;&gt;All Professions&lt;/option&gt;&lt;/select&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;*** id=&quot;loadingMembers&quot; class=&quot;loading&quot;&gt;******* members **** database...&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;members-grid&quot; id=&quot;membersGrid&quot;&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;section&quot; id=&quot;register&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;h2&gt;Register ** ****** Member&lt;/h2&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;**** id=&quot;registrationForm&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;form-grid&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;form-group&quot;&gt;&lt;label for=&quot;fullName&quot;&gt;Full Name *&lt;/label&gt;&lt;input type=&quot;text&quot; id=&quot;fullName&quot; required&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;form-group&quot;&gt;&lt;label for=&quot;phone&quot;&gt;Phone ****** *&lt;/label&gt;&lt;input type=&quot;tel&quot; id=&quot;phone&quot; required&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;form-group&quot;&gt;&lt;***** for=&quot;email&quot;&gt;Email&lt;/label&gt;&lt;input type=&quot;email&quot; id=&quot;email&quot;&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;form-group&quot;&gt;&lt;label for=&quot;profession&quot;&gt;Profession *&lt;/label&gt;&lt;input type=&quot;text&quot; id=&quot;profession&quot; required&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;form-group&quot;&gt;&lt;label for=&quot;city&quot;&gt;City *&lt;/label&gt;&lt;***** type=&quot;text&quot; id=&quot;city&quot; required&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;form-group&quot;&gt;&lt;label for=&quot;generation&quot;&gt;Generation&lt;/label&gt;&lt;****** id=&quot;generation&quot; required&gt;&lt;option value=&quot;&quot;&gt;Select Generation&lt;/option&gt;&lt;option value=&quot;1&quot;&gt;Generation 1 (Grandparents)&lt;/option&gt;&lt;option value=&quot;2&quot;&gt;Generation 2 (Parents)&lt;/option&gt;&lt;option value=&quot;3&quot;&gt;Generation 3 (Current)&lt;/option&gt;&lt;option value=&quot;4&quot;&gt;********** 4 (Children)&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;form-group&quot;&gt;&lt;label for=&quot;address&quot;&gt;Full Address&lt;/label&gt;&lt;******** id=&quot;address&quot;&gt;&lt;/textarea&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;*** class=&quot;form-group&quot;&gt;&lt;label for=&quot;notes&quot;&gt;Additional Information&lt;/label&gt;&lt;******** id=&quot;notes&quot; placeholder=&quot;Any ***** ******* you&apos;d like to share...&quot;&gt;&lt;/textarea&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button type=&quot;submit&quot; id=&quot;submitBtn&quot;&gt;Register Family Member&lt;/button&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;success-message&quot; id=&quot;successMessage&quot;&gt;✓ Registration successful! Your *********** *** been saved ** the database.&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;*** class=&quot;error-message&quot; id=&quot;errorMessage&quot;&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/form&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &lt;footer&gt;&lt;p&gt;&amp;copy; 2025 The Smith Family Clan. ********** our ****** for ****** generations.&lt;/p&gt;&lt;/footer&gt;</p>
+<p>&nbsp; &nbsp; &lt;script&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; // ⚠️ IMPORTANT: REPLACE THIS WITH **** GOOGLE APPS SCRIPT *** APP URL</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; const SCRIPT_URL = &apos;YOUR_GOOGLE_SCRIPT_URL_HERE&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; let allMembers = [];</p>
+<p><br></p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; // Load members from Google Sheets</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; async function loadMembers() {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const loadingDiv = document.getElementById(&apos;loadingMembers&apos;);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const gridDiv = document.getElementById(&apos;membersGrid&apos;);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; loadingDiv.style.******* = &apos;block&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; gridDiv.innerHTML = &apos;&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; try {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ***** response = await fetch(SCRIPT_URL);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const data = await response.json();</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; if (data.status === &apos;success&apos;) {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; allMembers = data.members;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; loadingDiv.style.display = &apos;none&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; displayMembers(allMembers);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; updateStats();</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; updateFilters();</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; } else {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; throw new Error(data.message);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; } catch (error) {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; loadingDiv.innerHTML = &apos;❌ Error loading members: &apos; + error.message + &apos;&lt;br&gt;&lt;small&gt;Make sure you ******** YOUR_GOOGLE_SCRIPT_URL_HERE with your ****** URL&lt;/small&gt;&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; console.error(&apos;Error:&apos;, error);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; // Save new member to Google Sheets</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; document.getElementById(&apos;registrationForm&apos;).addEventListener(&apos;submit&apos;, async function(e) {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; e.preventDefault();</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const submitBtn = document.getElementById(&apos;submitBtn&apos;);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const successMsg = document.getElementById(&apos;successMessage&apos;);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const errorMsg = document.getElementById(&apos;errorMessage&apos;);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; submitBtn.disabled = true;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; submitBtn.textContent = &apos;Saving...&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; successMsg.style.display = &apos;none&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; errorMsg.style.display = &apos;none&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const formData = {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; name: document.getElementById(&apos;fullName&apos;).value,</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; phone: document.getElementById(&apos;phone&apos;).value,</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; email: document.getElementById(&apos;email&apos;).value,</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; profession: document.getElementById(&apos;profession&apos;).value,</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; city: document.getElementById(&apos;city&apos;).value,</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; generation: document.getElementById(&apos;generation&apos;).value,</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; address: document.getElementById(&apos;address&apos;).value,</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; notes: document.getElementById(&apos;notes&apos;).value</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; };</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; try {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const response = await fetch(SCRIPT_URL, {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; method: &apos;POST&apos;,</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; body: JSON.stringify(formData)</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; });</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ***** data = await response.json();</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; if (data.status === &apos;success&apos;) {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; successMsg.style.display = &apos;block&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; this.reset();</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; setTimeout(() =&gt; {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; loadMembers();</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }, 2000);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; } else {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ***** new Error(data.message);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; } catch (error) {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; errorMsg.textContent = &apos;❌ Error: &apos; + error.message;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; errorMsg.style.display = &apos;block&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; console.error(&apos;Error:&apos;, error);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; } finally {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; submitBtn.disabled = false;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; submitBtn.textContent = &apos;Register Family Member&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; });</p>
+<p><br></p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; function displayMembers(membersToDisplay) {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const grid = document.getElementById(&apos;membersGrid&apos;);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; grid.********* = &apos;&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; if (membersToDisplay.length === 0) {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; grid.innerHTML = &apos;&lt;p style=&quot;text-align: center; color: #666; grid-column: 1/-1;&quot;&gt;No ******* found. ** *** first to register!&lt;/p&gt;&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; return;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; membersToDisplay.forEach(member =&gt; {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const initials = member.name ? member.name.split(&apos; &apos;).map(n =&gt; n[0]).join(&apos;&apos;) : &apos;?&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const card = document.createElement(&apos;div&apos;);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; card.className = &apos;profile-card&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; card.innerHTML = `</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;profile-header&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;profile-avatar&quot;&gt;${initials}&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;profile-details&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;profile-name&quot;&gt;${member.name || &apos;N/A&apos;}&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;profile-profession&quot;&gt;${member.profession || &apos;N/A&apos;}&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;profile-info&quot;&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;info-row&quot;&gt;&lt;span class=&quot;info-label&quot;&gt;📞&lt;/span&gt;&lt;span&gt;${member.phone || &apos;N/A&apos;}&lt;/span&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ${member.email ? `&lt;div class=&quot;info-row&quot;&gt;&lt;span class=&quot;info-label&quot;&gt;📧&lt;/span&gt;&lt;span&gt;${member.email}&lt;/span&gt;&lt;/div&gt;` : &apos;&apos;}</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;info-row&quot;&gt;&lt;span class=&quot;info-label&quot;&gt;🏙️&lt;/span&gt;&lt;span&gt;${member.city || &apos;N/A&apos;}&lt;/span&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;info-row&quot;&gt;&lt;span class=&quot;info-label&quot;&gt;👨&zwj;👩&zwj;👧&zwj;👦&lt;/span&gt;&lt;span&gt;Generation ${member.generation || &apos;N/A&apos;}&lt;/span&gt;&lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; grid.appendChild(card);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; });</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; function updateStats() {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; document.getElementById(&apos;totalMembers&apos;).textContent = allMembers.length;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ***** cities = *** Set(allMembers.map(m =&gt; m.city).filter(c =&gt; c));</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; document.getElementById(&apos;totalCities&apos;).textContent = cities.size;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; function updateFilters() {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const cities = [...new Set(allMembers.map(m =&gt; m.city).filter(c =&gt; c))];</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const *********** = [...*** Set(allMembers.map(m =&gt; m.profession).filter(p =&gt; p))];</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ***** ********** = document.getElementById(&apos;cityFilter&apos;);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const professionFilter = document.getElementById(&apos;professionFilter&apos;);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cityFilter.innerHTML = &apos;&lt;option value=&quot;&quot;&gt;*** Cities&lt;/option&gt;&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cities.forEach(city =&gt; {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; cityFilter.innerHTML += `&lt;option value=&quot;${city}&quot;&gt;${city}&lt;/option&gt;`;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; });</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; professionFilter.innerHTML = &apos;&lt;option value=&quot;&quot;&gt;*** Professions&lt;/option&gt;&apos;;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; professions.forEach(profession =&gt; {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; professionFilter.innerHTML += `&lt;option value=&quot;${profession}&quot;&gt;${profession}&lt;/option&gt;`;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; });</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; document.getElementById(&apos;searchInput&apos;).addEventListener(&apos;input&apos;, filterMembers);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; document.getElementById(&apos;cityFilter&apos;).addEventListener(&apos;change&apos;, filterMembers);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; document.getElementById(&apos;professionFilter&apos;).addEventListener(&apos;change&apos;, filterMembers);</p>
+<p><br></p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; function filterMembers() {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const ****** = document.getElementById(&apos;searchInput&apos;).value.toLowerCase();</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ***** city = document.getElementById(&apos;cityFilter&apos;).value;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const profession = document.getElementById(&apos;professionFilter&apos;).value;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const filtered = allMembers.filter(member =&gt; {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ***** matchesSearch = member.**** &amp;&amp; member.name.toLowerCase().includes(search);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const matchesCity = !city || member.city === city;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; const matchesProfession = !profession || member.profession === profession;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; return matchesSearch &amp;&amp; matchesCity &amp;&amp; matchesProfession;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; });</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; displayMembers(filtered);</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; }</p>
+<p><br></p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; document.querySelectorAll(&apos;a[href^=&quot;#&quot;]&apos;).forEach(anchor =&gt; {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; anchor.addEventListener(&apos;click&apos;, function (e) {</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; e.preventDefault();</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; document.querySelector(this.getAttribute(&apos;href&apos;)).scrollIntoView({ behavior: &apos;smooth&apos; });</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; });</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; });</p>
+<p><br></p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; // Load members on page load</p>
+<p>&nbsp; &nbsp; &nbsp; &nbsp; loadMembers();</p>
+<p>&nbsp; &nbsp; &lt;/script&gt;</p>
+<p>&lt;/body&gt;</p>
+<p>&lt;/html&gt;</p>
+<div style="color: red">Word to HTML trial - please <a href="https://wordtohtml.net/site/payment">Go PRO</a> to get whole HTML.</div>
